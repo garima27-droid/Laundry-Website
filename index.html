@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gridd.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <nav>
+        <div class="row">
+            <h2 class="logo">Logo</h2>
+           <ul class="list">
+               <li >Services</li>
+            <li >Home</li>
+            <li >About Us</li>
+            <li >Contact US</li>
+           </ul>
+
+<div class="menu-btn">☰</div>
+           
+           <div class="username">Username</div>
+        </div> 
+        
+       
+    </nav>
+    <section class="hero">
+        <div class=" leftdiv">
+            <h1>Revitalize Your</h1>
+            <h1>Clothes with Expert</h1>
+            <div class="highlight">
+             <h1>Laundry Services!</h1>
+            </div>
+            
+            <br>
+            <p class="long-copy">
+                 From premium dry cleaning to swift wash and fold,we <br>  deliver care and convenience.Schedule a pickup and <br> rediscover the freshness of your clothes today!</p>
+            <br>
+            <a class="id" href="#feature" ><ion-icon name="storefront"></ion-icon>
+                Book a services today!</a>
+        </div>
+        <div class=" rightdiv">
+            <img src="https://cdn3d.iconscout.com/3d/premium/thumb/laundry-3d-icon-png-download-8530782.png?f=webp" alt="Washing machine">
+        </div>
+    </section>
+    <section >
+         <div class="ddp">
+        <div class="span">
+            <ul class="section-nav">
+                <li>Our Achievments</li>
+            </ul>
+        </div>
+        <div class="ppd">
+         <ul class="social-links">
+
+    <li>
+        <h2 class="op">15+</h2>
+        <p>Laundry Services</p>
+    </li>
+
+    <li>
+        <h2 class="op">240+</h2>
+        <p>Happy Customers</p>
+    </li>
+
+    <li>
+        <h2 class="op">2+Yrs</h2>
+        <p>Experience</p>
+    </li>
+</ul>
+       </ul>
+        </div>
+    </div>
+    </section>
+
+<section class="booking-service group" id="feature">
+    <!-- left side -->
+     <div class="col span-2-of-3">
+      <div class="left-div">
+        <h1>Our Services</h1>
+        <p>Click On The Add To Cart Button To Add The Services To Your Cart</p>
+        <hr>
+        <div class="services">
+    
+            <div class="service-box">
+                <span><img src="https://img.icons8.com/?size=96&id=TuGM7hptg1O6&format=png" class="icon">  Dry Cleaning</span>
+                <span class="sb">₹200.00</span>
+                <button class="sd">Add Item ⊕</button>
+            </div>
+
+            <div class="service-box">
+                <span ><img src="https://img.icons8.com/?size=96&id=1LiIg6xWByOk&format=png" class="icon"> Wash&Fold</span>
+                <span class="sb">₹100.00</span>
+                <button class="sd">Add Item ⊕</button>
+            </div>
+
+            <div class="service-box">
+                <span> <img src="https://img.icons8.com/?size=96&id=12267&format=png" class="icon">Ironing</span>
+                <span class="sb">₹30.00</span>
+                <button class="sd" >Add Item ⊕</button>
+            </div>
+
+            <div class="service-box">
+                <span> <img src="https://img.icons8.com/?size=96&id=XjtrMeCzS3On&format=png"class="icon" >Stain Removal</span>
+                <span class="sb">₹500.00</span>
+                <button class="sd" >Add Item ⊕</button>
+            </div>
+
+            <div class="service-box">
+                <span> <img src="https://img.icons8.com/?size=96&id=srLUHSkTca7S&format=png" class="icon">Leather & Suede Cleaning</span>
+                <span class="sb">₹999.00</span>
+                <button class="sd">Add Item ⊕</button>
+            </div>
+
+            <div class="service-box">
+                <span> <img src="https://img.icons8.com/?size=96&id=17379&format=png" class="icon">Wedding Dress Cleaning</span>
+                <span class="sb">₹2800.00</span>
+                <button class="sd">Add Item ⊕ </button>
+            </div>
+            <hr>
+           <p class="sbb"> ℹ️ Add the items to the cart and book now</p>
+        </div>
+      </div>
+     </div>
+     <!-- right-side -->
+
+     <div class="col span-1-of-3 ">
+        <div class="right-div">
+        <h2 class="item">Added Items</h3>
+        <div class="cart">
+            <span class="sp">S.No</span>
+             <span class="sp">Service Name</span>
+            <span class="sp">Price</span>
+        </div>
+        <div id="cart-items"></div>
+        <p class="info-icon">ⓘ</p>
+       <h2 class="item-case">No item Added</h2>  
+        <p class="item-cases">Add items to the cart from the services bar</p>
+  
+        <div class="total">
+           <hr>
+            <span class="tp">Total Amount</span>
+            <span class="tp" id="total-price">₹0</span>
+        </div>
+      </div>
+        <div class="second" id="booking-form">
+                    <h3 class="bt">Book Now</h3>
+             <label class="lb" >Full Name</label>
+        <input type="text" name="name" id="name" placeholder="Your name" pattern="[A-Za-z ]+" required>
+        <div class="row-input">
+            <div>
+            <label class="lb">Email Id</label>
+            <input type="email" name="email" id="email" placeholder="Your email" required>
+            </div>
+            <div>
+             <label class="lb">Phone-Number</label>
+        <input type="tel" name="phone-number" id="phone-number" placeholder="000000000" maxlength="10" pattern="[0-9]{10}" required>
+            </div>
+        </div>
+        
+        <button class="btn">
+            Book Now
+        </button>
+        <p id="success-message"></p>
+        <p id="cart-message"></p>
+    </div>
+        </div>
+    
+</section>
+
+<section class="Quality description section">
+    <div class="serve">
+        <div>
+            <img src="img/Screenshot 2026-06-11 185003.png" alt="">
+            <h2>Premium Services</h2>
+    <p>Elevate your wardrobe with our meticulous dry cleaning,ensuring garments look and feel as good as new. </p>
+        </div>
+        <div>
+            <img src="img/Screenshot 2026-06-11 183353.png" alt="">
+        <h2>Quick Support</h2>
+        <p>WE're committed to providing prompt solution to ensure your expericence is smooth and worry-free.</p>
+        </div>
+        <div>
+            <img src="img/Screenshot 2026-06-11 184241.png" alt="">
+            <h2>Hassle Free Delivery</h2>
+            <p>Enjoy seamless services with our convenient pickup and delivery option,tailored to your schedule.</p>
+        </div>
+        <div>
+            <img src="img/Screenshot 2026-06-11 185256.png" alt="">
+            <h2>Affordable Prices</h2>
+            <p>Experience exceptional care without breaking the bank-our affordable prices make laundary day stress-free.</p>
+        </div>
+    </div>
+</section>
+
+<section class="brand">
+<h2>Subscribe to our  <br>newsletter.</h2>
+  <div class="news-form"> 
+        <input class="lbb" type="text" name="name" id="name" placeholder="Full name" >
+            <input class="lbb" type="email" name="email" id="email" placeholder="Email">
+            <button class="subscribe">Subscribe</button>
+            </div>
+</section>
+
+<footer class="element">
+    <div class="dl">
+<h1 class="hp">Logo</h1>
+    <h4>About us</h4>
+    <p class="pa">Lorem ipsum dolor, sit amet consectetur <br> adipisicing. </p>
+    </div>
+    <div><h3 class="dk">Important Links</h3>
+        <li class="dm">About us</li>
+        <li class="dm">Contact us</li>
+        <li class="dm">Privacy Policy</li>
+        <li class="dm">Term of use</li>
+        <li class="dm">Refund Policy</li>
+    </div>
+    <div>
+        <h3 class="dk">Contact</h3>
+        <li class="dm">mail@site.com</li>
+        <li class="dm">+91 9123456780</li>
+    </div>
+    <div>
+        <h3>Follow Us</h3>
+  <ion-icon name="logo-instagram"></ion-icon>
+<ion-icon name="logo-facebook"></ion-icon>
+<ion-icon name="logo-twitter"></ion-icon>
+<ion-icon name="logo-youtube"></ion-icon>
+    </div>
+</footer>
+
+<script
+  type="text/javascript"
+  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
